@@ -19,7 +19,7 @@ function setLanguage(language) {
         document.querySelector('p:nth-of-type(4)').innerHTML = 'Some services may require registration. Users are responsible for the security of their account. <strong>EduKids</strong> is not responsible for the misuse of an unprotected account.';
 
         // Modificar el enlace de la política de privacidad
-        document.querySelector('#privacy-policy').innerHTML = 'For more information, please review our <a href="privacy-policy.html" id="privacy-link">Privacy Policy</a>.';
+        document.querySelector('#privacy-policy').innerHTML = 'For more information, please review our <a href="PoliticaPrivacidad.html" id="privacy-link">Privacy Policy</a>.';
 
         document.querySelector('h2:nth-of-type(6)').textContent = '6. Limitation of Liability';
         document.querySelector('p:nth-of-type(6)').innerHTML = '<strong>EduKids</strong> does not guarantee that the platform will be error-free or uninterrupted. We are not responsible for damages resulting from the use or inability to use the platform.';
@@ -58,7 +58,7 @@ function setLanguage(language) {
         document.querySelector('p:nth-of-type(4)').innerHTML = 'Algunos servicios pueden requerir registro. Los usuarios son responsables de la seguridad de su cuenta. <strong>EduKids</strong> no se hace responsable por el uso indebido de una cuenta no protegida.';
 
         // Modificar el enlace de la política de privacidad en español
-        document.querySelector('#privacy-policy').innerHTML = 'Para más información, revisa nuestra <a href="politica-privacidad.html" id="privacy-link">Política de Privacidad</a>.';
+        document.querySelector('#privacy-policy').innerHTML = 'Para más información, revisa nuestra <a href="PoliticaPrivacidad.html" id="privacy-link">Política de Privacidad</a>.';
 
         document.querySelector('h2:nth-of-type(6)').textContent = '6. Limitación de responsabilidad';
         document.querySelector('p:nth-of-type(6)').innerHTML = '<strong>EduKids</strong> no garantiza que la plataforma esté libre de errores o interrupciones. No nos hacemos responsables por daños derivados del uso o la incapacidad de usar la plataforma.';
